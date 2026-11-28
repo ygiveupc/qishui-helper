@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.venvqt/
+.venvgui/
+venv/
+env/
+
+# 构建产物
+build/
+dist/
+*.spec.bak
+*.egg-info/
+
+# 自解压运行环境（首次运行生成 / 由 build_slim.py 产出，体积很大）
+runtime/
+runtime_slim/
+runtime_src/
+*_runtime/
+
+# 调试与截图
+debug_clicks/
+*.png
+*.jpg
+*.log
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 配置文件（含本机设备序列号等，不上传）
+config.json
